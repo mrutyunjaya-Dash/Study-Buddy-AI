@@ -1,0 +1,31 @@
+# Environment
+.env
+studybuddyAI/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local IDE
+.vscode/
+.idea/
+
+# Frontend
+node_modules/
+dist/
+
+# Generated application data
+uploads/
+chunk_store/
+faiss_db/
+document_store.json
+
+# Generated files
+notes.pdf
+summary.pdf
+
+# Local dependency backup
+requirements-full.txt
