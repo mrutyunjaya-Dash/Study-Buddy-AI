@@ -1,3 +1,5 @@
+# Actually this is my first project iam sorry for the project structure.
+
 # 📚 Study Buddy AI
 
 Study Buddy AI is an AI-powered study assistant that helps students learn directly from their PDF documents.
